@@ -117,11 +117,11 @@
       "widgetId": "readme-quotes",
       "name": "Readme-quotes Widget",
       "position": {
-        "x": 0,
-        "y": 564
+        "x": 16,
+        "y": 556
       },
       "size": {
-        "width": 500,
+        "width": 560,
         "height": 248
       },
       "config": {
@@ -137,8 +137,8 @@
       "widgetId": "pokemon-card",
       "name": "Pokemon-card Widget",
       "position": {
-        "x": 560,
-        "y": 564
+        "x": 576,
+        "y": 548
       },
       "size": {
         "width": 192,
@@ -301,7 +301,7 @@
       "name": "Codeweb-retro-grid Widget (Cópia)",
       "position": {
         "x": 0,
-        "y": 16
+        "y": 0
       },
       "size": {
         "width": 800,
@@ -352,7 +352,7 @@
   "templateId": "codeweb",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797426856265_8eof2",
-    "updatedAt": "2026-12-16T13:14:19.520Z"
+    "revision": "rev_1797427135901_wvzc7",
+    "updatedAt": "2026-12-16T13:18:58.627Z"
   }
 }
