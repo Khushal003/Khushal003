@@ -47,7 +47,7 @@
       "name": "Codeweb-social-badge Widget",
       "position": {
         "x": 0,
-        "y": 504
+        "y": 524
       },
       "size": {
         "width": 800,
@@ -92,7 +92,7 @@
       "name": "Controlplane-command-deck Widget",
       "position": {
         "x": 0,
-        "y": 224
+        "y": 248
       },
       "size": {
         "width": 800,
@@ -118,10 +118,10 @@
       "name": "Readme-quotes Widget",
       "position": {
         "x": 16,
-        "y": 556
+        "y": 564
       },
       "size": {
-        "width": 560,
+        "width": 592,
         "height": 248
       },
       "config": {
@@ -137,8 +137,8 @@
       "widgetId": "pokemon-card",
       "name": "Pokemon-card Widget",
       "position": {
-        "x": 576,
-        "y": 548
+        "x": 608,
+        "y": 564
       },
       "size": {
         "width": 192,
@@ -339,7 +339,7 @@
     }
   ],
   "globalStyles": {
-    "backgroundColor": "#0a0a14",
+    "backgroundColor": "#060606",
     "textColor": "#d6e0f0",
     "accentColor": "#6cc382",
     "borderColor": "#1e1e38",
@@ -352,7 +352,7 @@
   "templateId": "codeweb",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797427135901_wvzc7",
-    "updatedAt": "2026-12-16T13:18:58.627Z"
+    "revision": "rev_1797427248272_ezcro",
+    "updatedAt": "2026-12-16T13:20:51.232Z"
   }
 }
