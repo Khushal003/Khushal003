@@ -91,11 +91,11 @@
       "widgetId": "controlplane-command-deck",
       "name": "Controlplane-command-deck Widget",
       "position": {
-        "x": 0,
-        "y": 248
+        "x": 8,
+        "y": 256
       },
       "size": {
-        "width": 800,
+        "width": 784,
         "height": 300
       },
       "config": {
@@ -260,7 +260,7 @@
       "name": "Codeweb-retro-grid Widget (Cópia)",
       "position": {
         "x": 0,
-        "y": 16
+        "y": 24
       },
       "size": {
         "width": 800,
@@ -300,11 +300,11 @@
       "widgetId": "codeweb-retro-grid",
       "name": "Codeweb-retro-grid Widget (Cópia)",
       "position": {
-        "x": 0,
+        "x": 24,
         "y": 0
       },
       "size": {
-        "width": 800,
+        "width": 760,
         "height": 260
       },
       "config": {
@@ -352,7 +352,7 @@
   "templateId": "codeweb",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797427248272_ezcro",
-    "updatedAt": "2026-12-16T13:20:51.232Z"
+    "revision": "rev_1797427545479_azmws",
+    "updatedAt": "2026-12-16T13:25:47.927Z"
   }
 }
