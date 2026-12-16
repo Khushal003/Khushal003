@@ -1,12 +1,12 @@
 # Hi 👋, I'm Khushal Kamble
  
-**Full Stack Developer** at NJ Soft Tech, based in Nagpur, India.
+**Full Stack Developer** , in Nagpur, India.
  
 I build scalable web applications and enjoy turning ideas into real products.
  
 ## 🔭 About Me
  
-- 💼 Working as a Full Stack Developer at NJ Soft Tech
+- 💼 Working as a Full Stack Developer currently looking for a job role
 - 🌱 Currently building real-world applications and exploring AI integrations
 - 📚 Always learning new technologies
 - 💬 Ask me about MERN Stack, Java, Spring Boot and REST APIs
