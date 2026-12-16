@@ -1,12 +1,12 @@
 # Hi 👋, I'm Khushal Kamble
  
-**Full Stack Developer** , in Nagpur, India.
+**Full Stack Developer** at NJ Soft Tech, based in Nagpur, India.
  
 I build scalable web applications and enjoy turning ideas into real products.
  
 ## 🔭 About Me
  
-- 💼 Working as a Full Stack Developer and looking for a Job Role
+- 💼 Working as a Full Stack Developer at NJ Soft Tech
 - 🌱 Currently building real-world applications and exploring AI integrations
 - 📚 Always learning new technologies
 - 💬 Ask me about MERN Stack, Java, Spring Boot and REST APIs
@@ -14,22 +14,39 @@ I build scalable web applications and enjoy turning ideas into real products.
  
 ## 🛠️ Tech Stack
  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+<p align="center">
+  <a href="https://developer.mozilla.org/docs/Web/HTML" title="HTML5"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="44" alt="HTML5"/></a>
+  <a href="https://developer.mozilla.org/docs/Web/CSS" title="CSS3"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="44" alt="CSS3"/></a>
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="44" alt="JavaScript"/></a>
+  <a href="https://react.dev" title="React"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="44" alt="React"/></a>
+  <a href="https://angular.dev" title="Angular"><img src="https://skillicons.dev/icons?i=angular&theme=dark" width="44" alt="Angular"/></a>
+  <a href="https://tailwindcss.com" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="44" alt="Tailwind CSS"/></a>
+  <a href="https://nodejs.org" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="44" alt="Node.js"/></a>
+  <a href="https://expressjs.com" title="Express"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="44" alt="Express"/></a>
+  <a href="https://www.java.com" title="Java"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="44" alt="Java"/></a>
+  <a href="https://spring.io/projects/spring-boot" title="Spring Boot"><img src="https://skillicons.dev/icons?i=spring&theme=dark" width="44" alt="Spring Boot"/></a>
+  <a href="https://www.mongodb.com" title="MongoDB"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="44" alt="MongoDB"/></a>
+  <a href="https://www.mysql.com" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="44" alt="MySQL"/></a>
+  <a href="https://git-scm.com" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="44" alt="Git"/></a>
+  <a href="https://github.com" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="44" alt="GitHub"/></a>
+  <a href="https://www.postman.com" title="Postman"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="44" alt="Postman"/></a>
+  <a href="https://code.visualstudio.com" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="44" alt="VS Code"/></a>
+</p>
+ 
+<details>
+<summary><b>👆 Click to see how I use them</b></summary>
+<br/>
+ 
+| Area | Tools |
+|------|-------|
+| 🎨 **Frontend** | HTML, CSS, JavaScript, React, Angular, Tailwind CSS |
+| ⚙️ **Backend** | Node.js, Express, Java, Spring Boot |
+| 🗄️ **Database** | MongoDB, MySQL |
+| 🧰 **Tools** | Git, GitHub, Postman, VS Code |
+ 
+> 💡 Tip: Click any icon above to open its official website.
+ 
+</details>
  
 ## 🚀 Projects
  
