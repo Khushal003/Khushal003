@@ -1,206 +1,147 @@
-# 👋 Hey, I'm Khushal Kamble!
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:080B16,50:172B45,100:00C896&height=230&section=header&text=KHUSHAL%20KAMBLE&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20SOFTWARE%20DEVELOPER&descSize=17&descAlignY=58&descColor=00E5B0)
 
-\<div align="center">
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=00E5B0&center=true&vCenter=true&width=800&lines=Building+Digital+Experiences;MERN+Stack+Developer;Java+%26+Spring+Boot+Developer;Turning+Ideas+Into+Real+Applications)
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C7744&height=220&section=header&text=Khushal%20Kamble&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Software%20Developer%20%7C%20MERN%20%7C%20Java&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C7744\&height=220\&section=header\&text=Khushal%20Kamble\&fontSize=52\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Full%20Stack%20Software%20Developer%20%7C%20MERN%20%7C%20Java\&descAlignY=58\&descSize=17)" width="100%" />
-
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)"> \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=39D353&center=true&vCenter=true&width=650&lines=Full+Stack+Software+Developer;MERN+Stack+%7C+Java+%26+Spring+Boot;Building+Scalable+Web+Applications;Turning+Ideas+Into+Digital+Products](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=900\&color=39D353\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Software+Developer;MERN+Stack+%7C+Java+%26+Spring+Boot;Building+Scalable+Web+Applications;Turning+Ideas+Into+Digital+Products)" alt="Typing SVG" /> \</a>
-
-\<br/>
-
-\<a href="[https://github.com/Khushal003](https://github.com/Khushal003)">
-\<img src="[https://komarev.com/ghpvc/?username=Khushal003&label=PROFILE+VIEWS&color=2ea043&style=for-the-badge](https://komarev.com/ghpvc/?username=Khushal003\&label=PROFILE+VIEWS\&color=2ea043\&style=for-the-badge)" />
-\</a>
-\<a href="[https://github.com/Khushal003?tab=followers](https://github.com/Khushal003?tab=followers)">
-\<img src="[https://img.shields.io/github/followers/Khushal003?label=FOLLOWERS&style=for-the-badge&color=238636](https://img.shields.io/github/followers/Khushal003?label=FOLLOWERS\&style=for-the-badge\&color=238636)" />
-\</a>
-\<a href="[https://github.com/Khushal003?tab=repositories](https://github.com/Khushal003?tab=repositories)">
-\<img src="[https://img.shields.io/badge/Repositories-Explore-2ea043?style=for-the-badge&logo=github](https://img.shields.io/badge/Repositories-Explore-2ea043?style=for-the-badge\&logo=github)" />
-\</a>
-
-\</div>
+[![Profile Views](https://komarev.com/ghpvc/?username=Khushal003&label=PROFILE+VIEWS&color=00C896&style=for-the-badge)](https://github.com/Khushal003)
+[![Followers](https://img.shields.io/github/followers/Khushal003?style=for-the-badge&logo=github&color=172B45)](https://github.com/Khushal003?tab=followers)
+[![Stars](https://img.shields.io/github/stars/Khushal003?style=for-the-badge&logo=github&color=00C896)](https://github.com/Khushal003?tab=repositories)
 
 ---
 
-## 🧑‍💻 About Me
+## 👨‍💻 WHO AM I?
 
-\<img align="right" alt="Coding" width="280" src="[https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif](https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif)" />
+![Developer](https://img.shields.io/badge/ROLE-Full_Stack_Developer-00C896?style=flat-square)
+![Location](https://img.shields.io/badge/LOCATION-Nagpur%2C_India-172B45?style=flat-square)
+![Focus](https://img.shields.io/badge/FOCUS-Web_Development-00C896?style=flat-square)
 
-- 🚀 Full Stack Software Developer at **NJ Soft Tech**
-- 🌱 Working with **MERN Stack & AI**
-- ☕ Experienced in **Java & Spring Boot**
-- ⚡ Interested in building real-world applications.
-- 🔭 Exploring scalable backend systems and modern web technologies.
-- 📍 Nagpur, Maharashtra, India.
+I'm **Khushal Kamble**, a Full Stack Software Developer passionate about building practical, scalable and user-friendly applications.
 
-\<br clear="right"/>
+- 🚀 Currently working at **NJ Soft Tech**
+- 💻 Building applications using MERN Stack & AI
+- ☕ Experienced in Java and Spring Boot
+- ⚡ Interested in backend engineering and real-world problem solving
+- 🌱 Always learning and exploring new technologies
 
-## ⚡ Tech Arsenal
-
-\<div align="center">
-
-### 🎨 Frontend Development
-
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,angular,tailwind,bootstrap,vite&theme=dark](https://skillicons.dev/icons?i=html,css,js,react,angular,tailwind,bootstrap,vite\&theme=dark)" />
-
-### ⚙️ Backend Development
-
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,java,spring&theme=dark](https://skillicons.dev/icons?i=nodejs,express,java,spring\&theme=dark)" />
-
-### 🗄️ Database & Tools
-
-\<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postman,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=mongodb,mysql,postman,git,github,vscode\&theme=dark)" />
-
-\</div>
+[![Portfolio](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-00C896?style=for-the-badge&logo=googlechrome&logoColor=white)](https://khushal-portfolio-live.netlify.app)
 
 ---
 
-## 📊 GitHub Analytics
+## ⚡ TECH STACK
 
-\<div align="center">
+### 🎨 Frontend
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Khushal003&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Khushal003\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" />
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Khushal003&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Khushal003\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" />
+![Frontend](https://skillicons.dev/icons?i=html,css,js,react,angular,tailwind,bootstrap,vite&theme=dark)
 
-\<br/>
+### ⚙️ Backend
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=Khushal003&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Khushal003\&theme=tokyonight\&hide_border=true)" />
+![Backend](https://skillicons.dev/icons?i=nodejs,express,java,spring&theme=dark)
 
-\<br/>
+### 🗄️ Database
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=Khushal003&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7](https://github-profile-trophy.vercel.app/?username=Khushal003\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&column=7)" width="100%" />
+![Database](https://skillicons.dev/icons?i=mongodb,mysql&theme=dark)
 
-\</div>
+### 🛠️ Tools & Technologies
 
-## 📈 Contribution Graph
-
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Khushal003&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Khushal003\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" />
-
-\</div>
+![Tools](https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark)
 
 ---
 
-## 🚀 Featured Projects
+## 📊 GITHUB PERFORMANCE
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Khushal003&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true)
 
-### 🍽️ Rasoi — Restaurant Process Management
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Khushal003&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
 
-\<img src="[https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React.js-61DAFB?style=flat-square\&logo=react\&logoColor=black)" />
-\<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=node.js\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socket.io&logoColor=white](https://img.shields.io/badge/Socket.IO-010101?style=flat-square\&logo=socket.io\&logoColor=white)" />
-
-A multi-restaurant management platform featuring table management, batch-wise orders, billing, real-time order updates and role-based workflows.
+![GitHub Streak](https://streak-stats.demolab.com?user=Khushal003&theme=tokyonight&hide_border=true)
 
 ---
 
-### ⭐ Raay — Review Management & QR System
+## 🏆 GITHUB TROPHIES
 
-\<img src="[https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React.js-61DAFB?style=flat-square\&logo=react\&logoColor=black)" />
-\<img src="[https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=flat-square\&logo=express\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)" />
-
-A QR-based customer review management system with a workflow that redirects customers to Google Reviews.
+![Trophies](https://github-profile-trophy.vercel.app/?username=Khushal003&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=4)
 
 ---
 
-### 📋 Hisaab — Project & Resource Management
+## 📈 CONTRIBUTION ACTIVITY
 
-\<img src="[https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React.js-61DAFB?style=flat-square\&logo=react\&logoColor=black)" />
-\<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=node.js\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)" />
-
-A business management application covering transactions, projects, dashboards and authentication.
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Khushal003&theme=tokyo-night&hide_border=true&area=true&custom_title=Khushal's%20Contribution%20Graph)
 
 ---
 
-### 🎓 Student Management System
+## 🚀 FEATURED PROJECTS
 
-\<img src="[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square\&logo=springboot\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" />
+### 🍽️ RASOI — Restaurant Process Management System
 
-A full-stack application with RESTful APIs and complete student CRUD operations.
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Socket](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socket.io&logoColor=white)
 
-\</div>
+A multi-restaurant management platform with table management, batch-wise order processing, billing, real-time updates and role-based access.
 
----
+### ⭐ RAAY — Review Management & QR System
 
-## 💼 Professional Journey
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-\<table>
-\<tr>
-\<td width="50%" align="center">
+QR-based review management application with customer review workflows and Google Reviews redirection.
 
-### 🚀 NJ Soft Tech
+### 📋 HISAAB — Project & Resource Management
 
-**Full Stack Software Developer**
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-`July 2026 – Present`
+Business management application covering transactions, projects, dashboards and authentication.
 
-MERN Stack & AI
+### 🎓 STUDENT MANAGEMENT SYSTEM
 
-\</td>
-\<td width="50%" align="center">
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-### ⚡ SenseLive
-
-**Full Stack Development Intern**
-
-`June 2024 – December 2024`
-
-Angular • HRMS • IoT
-
-\</td>
-\</tr>
-\</table>
+Full-stack student management application with REST APIs, CRUD operations and MySQL database integration.
 
 ---
 
-## 🎓 Education & Certifications
+## 💼 PROFESSIONAL EXPERIENCE
 
-\<div align="center">
+| Organization | Position | Duration |
+|---|---|---|
+| 🚀 NJ Soft Tech | Full Stack Software Developer | Jul 2026 – Present |
+| ⚡ SenseLive | Full Stack Development Intern | Jun 2024 – Dec 2024 |
 
-\<img src="[https://img.shields.io/badge/B.Tech-Computer_Science-2ea043?style=for-the-badge&logo=bookstack&logoColor=white](https://img.shields.io/badge/B.Tech-Computer_Science-2ea043?style=for-the-badge\&logo=bookstack\&logoColor=white)" />
+---
+
+## 🎓 EDUCATION & CERTIFICATIONS
+
+![BTech](https://img.shields.io/badge/B.Tech-Computer_Science-00C896?style=for-the-badge&logo=bookstack&logoColor=white)
 
 **G.H. Raisoni College of Engineering and Management**
 
-Nagpur | 2021 – 2025 | CGPA: 7.53
+Nagpur, India | 2021–2025 | CGPA: 7.53
 
-\<br/>
-
-\<img src="[https://img.shields.io/badge/Java_Full_Stack-NLT_Infotech-blue?style=flat-square](https://img.shields.io/badge/Java_Full_Stack-NLT_Infotech-blue?style=flat-square)" /> \<img src="[https://img.shields.io/badge/Web_Development-Code_Mate-purple?style=flat-square](https://img.shields.io/badge/Web_Development-Code_Mate-purple?style=flat-square)" /> \<img src="[https://img.shields.io/badge/C_Programming-Pegasus-orange?style=flat-square](https://img.shields.io/badge/C_Programming-Pegasus-orange?style=flat-square)" />
-
-\</div>
+![Java](https://img.shields.io/badge/Java_Full_Stack-NLT_Infotech-blue?style=flat-square)
+![Web](https://img.shields.io/badge/Web_Development-Code_Mate-purple?style=flat-square)
+![C](https://img.shields.io/badge/C_Programming-Pegasus-orange?style=flat-square)
 
 ---
 
-## 🤝 Let's Connect!
+## 🌐 CONNECT WITH ME
 
-\<div align="center">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khushal-kamble-949483302)
 
-\<a href="[https://www.linkedin.com/in/khushal-kamble-949483302](https://www.linkedin.com/in/khushal-kamble-949483302)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
-\<a href="[https://khushal-portfolio-live.netlify.app](https://khushal-portfolio-live.netlify.app)">
-\<img src="[https://img.shields.io/badge/Portfolio-Visit-2ea043?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-2ea043?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-\</a>
-\<a href="mailto\:khushal.arun.kamble\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-\</a>
-\<a href="[https://github.com/Khushal003](https://github.com/Khushal003)">
-\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-00C896?style=for-the-badge&logo=googlechrome&logoColor=white)](https://khushal-portfolio-live.netlify.app)
 
-\<br/>\<br/>
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Khushal003)
 
-### 💚 Thanks for visiting my profile!
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khushal.arun.kamble@gmail.com)
 
-**Code • Create • Innovate • Repeat**
+---
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2C7744,50:203A43,100:0F2027&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2C7744,50:203A43,100:0F2027\&height=120\&section=footer)" width="100%" />
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:080B16,50:172B45,100:00C896&height=130&section=footer)
 
-\</div>
+**✨ Code. Create. Innovate. Repeat.**
+
+⭐ If you like my work, consider exploring my repositories and leaving a star!
