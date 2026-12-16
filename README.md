@@ -4,7 +4,9 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:6A00FF,35:D900FF,70:FF1688,100:00D9FF&text=KHUSHAL%20KAMBLE&fontSize=52&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20CREATIVE%20PROBLEM%20SOLVER&descSize=14&descAlignY=60" width="100%"/>
 </p>
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Khushal003/Khushal003/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2000&pause=600&color=00E5FF&center=true&vCenter=true&width=650&lines=Building+Scalable+Web+Applications;MERN+Stack+%7C+Java+%7C+Spring+Boot;Turning+Ideas+Into+Digital+Experiences" />
 </p>
