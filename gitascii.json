@@ -5,11 +5,11 @@
       "widgetId": "codeweb-retro-grid",
       "name": "Codeweb-retro-grid Widget",
       "position": {
-        "x": 12,
-        "y": 16
+        "x": 0,
+        "y": 0
       },
       "size": {
-        "width": 776,
+        "width": 800,
         "height": 264
       },
       "config": {
@@ -47,7 +47,7 @@
       "name": "Codeweb-social-badge Widget",
       "position": {
         "x": 0,
-        "y": 524
+        "y": 504
       },
       "size": {
         "width": 800,
@@ -91,11 +91,11 @@
       "widgetId": "controlplane-command-deck",
       "name": "Controlplane-command-deck Widget",
       "position": {
-        "x": 12,
-        "y": 248
+        "x": 0,
+        "y": 232
       },
       "size": {
-        "width": 776,
+        "width": 800,
         "height": 300
       },
       "config": {
@@ -118,7 +118,7 @@
       "name": "Readme-quotes Widget",
       "position": {
         "x": 16,
-        "y": 564
+        "y": 540
       },
       "size": {
         "width": 592,
@@ -138,7 +138,7 @@
       "name": "Pokemon-card Widget",
       "position": {
         "x": 608,
-        "y": 564
+        "y": 548
       },
       "size": {
         "width": 192,
@@ -270,7 +270,7 @@
   "templateId": "codeweb",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797427681918_bnuc7",
-    "updatedAt": "2026-12-16T13:28:04.324Z"
+    "revision": "rev_1797486558914_gxr7c",
+    "updatedAt": "2026-12-17T05:49:24.483Z"
   }
 }
