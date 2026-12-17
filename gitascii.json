@@ -9,7 +9,7 @@
         "y": 0
       },
       "size": {
-        "width": 800,
+        "width": 792,
         "height": 264
       },
       "config": {
@@ -48,7 +48,7 @@
       "name": "Codeweb-social-badge Widget",
       "position": {
         "x": 0,
-        "y": 496
+        "y": 504
       },
       "size": {
         "width": 800,
@@ -271,7 +271,7 @@
   "templateId": "codeweb",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797486636460_j9am6",
-    "updatedAt": "2026-12-17T05:50:42.494Z"
+    "revision": "rev_1797487859895_k1885",
+    "updatedAt": "2026-12-17T06:11:03.631Z"
   }
 }
