@@ -31,23 +31,23 @@
 
   <!-- <rect class="" width="800" height="812" fill="#ffffff" rx="0" /> -->
 <defs>
-  <linearGradient id="bg-premium-cyber" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#1a051d"/>
-    <stop offset="50%" stop-color="#0a020f"/>
-    <stop offset="100%" stop-color="#2b0416"/>
+  <linearGradient id="bg-light-mango" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#ffe082"/>
+    <stop offset="50%" stop-color="#ffab91"/>
+    <stop offset="100%" stop-color="#f48fb1"/>
   </linearGradient>
-  <radialGradient id="bg-glow-1" cx="85%" cy="10%" r="65%">
-    <stop offset="0%" stop-color="#ff0055" stop-opacity="0.45"/>
-    <stop offset="100%" stop-color="#ff0055" stop-opacity="0"/>
+  <radialGradient id="bg-glow-mango-1" cx="85%" cy="8%" r="60%">
+    <stop offset="0%" stop-color="#ff1744" stop-opacity="0.35"/>
+    <stop offset="100%" stop-color="#ff1744" stop-opacity="0"/>
   </radialGradient>
-  <radialGradient id="bg-glow-2" cx="10%" cy="90%" r="60%">
-    <stop offset="0%" stop-color="#8a2be2" stop-opacity="0.40"/>
-    <stop offset="100%" stop-color="#8a2be2" stop-opacity="0"/>
+  <radialGradient id="bg-glow-mango-2" cx="10%" cy="92%" r="55%">
+    <stop offset="0%" stop-color="#ff9100" stop-opacity="0.40"/>
+    <stop offset="100%" stop-color="#ff9100" stop-opacity="0"/>
   </radialGradient>
 </defs>
-<rect width="800" height="812" fill="url(#bg-premium-cyber)" rx="0" />
-<rect width="800" height="812" fill="url(#bg-glow-1)" rx="0" />
-<rect width="800" height="812" fill="url(#bg-glow-2)" rx="0" />
+<rect width="800" height="812" fill="url(#bg-light-mango)" rx="0" />
+<rect width="800" height="812" fill="url(#bg-glow-mango-1)" rx="0" />
+<rect width="800" height="812" fill="url(#bg-glow-mango-2)" rx="0" />
   
     <g transform="translate(0, 0)" id="widget-widget_1797422624421_0">
 
