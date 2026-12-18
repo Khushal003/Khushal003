@@ -249,8 +249,8 @@
             "image": "https://assets.tcgdex.net/en/sv/sv04.5/018/low.png"
           }
         ],
-        "imageUrl": "https://assets.tcgdex.net/en/swsh/fut2020/1/low.webp",
-        "cardRawUrl": "https://assets.tcgdex.net/en/swsh/fut2020/1/low.png"
+        "imageUrl": "https://assets.tcgdex.net/en/base/basep/1/low.webp",
+        "cardRawUrl": "https://assets.tcgdex.net/en/base/basep/1/low.png"
       },
       "locked": false,
       "visible": true,
@@ -271,7 +271,7 @@
   "templateId": "codeweb",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797487859895_k1885",
-    "updatedAt": "2026-12-17T06:11:03.631Z"
+    "revision": "rev_1797576867209_kgnpy",
+    "updatedAt": "2026-12-18T06:54:29.269Z"
   }
 }
